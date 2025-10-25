@@ -2,6 +2,7 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | SI | EFR32MG21A020F768IM32 | ARM Cortex-M33 | 80 | 64 | 768 | [Link](https://www.silabs.com/wireless/zigbee/efr32mg21-series-2-socs/device.efr32mg21a020f768im32?tab=specs) [PDF](https://www.silabs.com/documents/public/data-sheets/efr32mg21-datasheet.pdf) |
 | SI | EFR32MG24A020F1024IM40 | ARM Cortex-M33 | 78 | 128 | 1024 | [Link](https://www.silabs.com/wireless/zigbee/efr32mg24-series-2-socs/device.efr32mg24a020f1024im40?tab=specs) [PDF](https://www.silabs.com/documents/public/data-sheets/efr32mg24-datasheet.pdf) |
+| SI | EFR32MG24A420F1536IM40 | ARM Cortex-M33 | 78 | 256 | 1536 | [Link](https://www.silabs.com/wireless/zigbee/efr32mg24-series-2-socs/device.efr32mg24a420f1536im40?tab=specs) [PDF](https://www.silabs.com/documents/public/data-sheets/efr32mg24-datasheet.pdf)
 | SI | MGM240PA32VNN | ARM Cortex-M33 | 78 | 256 | 1536 | [Link](https://www.silabs.com/wireless/zigbee/efr32mg24-series-2-modules/device.mgm240pa32vnn?tab=specs) [PDF](https://www.silabs.com/documents/public/data-sheets/mgm240p-datasheet.pdf) |
 | SI | EFR32MG26B420F3200IM48 | ARM Cortex-M33 | 78 | 512 | 3200 | [Link](https://www.silabs.com/wireless/zigbee/efr32mg26-series-2-socs/device.efr32mg26b420f3200im48?tab=specs) [PDF](https://www.silabs.com/documents/public/data-sheets/efr32mg26-datasheet.pdf) |
 | TI | CC2652P | ARM Cortex-M4F | 48 | 88 | 352 | [Link](https://www.ti.com/product/CC2652P) [PDF](https://www.ti.com/lit/ds/symlink/cc2652p.pdf) |
